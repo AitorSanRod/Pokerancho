@@ -21,6 +21,22 @@ export interface Announcement {
 /** Anuncios del tablón, del más nuevo al más viejo; el primero sale en una ventana al entrar hasta que se ve */
 export const ANNOUNCEMENTS: Announcement[] = [
   {
+    id: 'raids-2026-12-02',
+    date: '2026-12-02',
+    title: '¡Llegan los legendarios a las Raids!',
+    text: 'La rotación Normal pasa a los legendarios: Articuno, Zapdos y Moltres (nivel 75, desde nivel 50 para entrar), y Mew y Mewtwo (nivel 80, desde nivel 55), todos con los premios más altos. En Difíciles, jefes de nivel 100 que piden nivel 80 para entrar y dan cinco veces esos premios.',
+    groups: [
+      {
+        label: 'Normal',
+        speciesIds: [POKEMON.Articuno, POKEMON.Zapdos, POKEMON.Moltres, POKEMON.Mew, POKEMON.Mewtwo],
+      },
+      {
+        label: 'Difíciles',
+        speciesIds: [POKEMON.Dragonite, POKEMON.Salamence, POKEMON.Ferropalmas, POKEMON.Melenaleteo],
+      },
+    ],
+  },
+  {
     id: 'raids-2026-11-23',
     date: '2026-11-23',
     title: '¡Nueva rotación de Raids!',

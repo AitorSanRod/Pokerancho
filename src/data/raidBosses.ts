@@ -26,11 +26,11 @@ export const HARD_RAID_STAT_MULT = 1.5
 
 /** Jefes de la rotación «Normal» de la pestaña Raids (y de la pestaña sin servidor), en este orden */
 export const RAID_BOSSES: RaidBoss[] = [
-  { speciesId: POKEMON.Eevee, level: 20, minLevel: 10, tier: RaidTier.Low },
-  { speciesId: POKEMON.Scyther, level: 35, minLevel: 15, tier: RaidTier.Mid },
-  { speciesId: POKEMON.Pinsir, level: 45, minLevel: 25, tier: RaidTier.Mid },
-  { speciesId: POKEMON.Lapras, level: 45, minLevel: 30, tier: RaidTier.Mid },
-  { speciesId: POKEMON.Dragonite, level: 50, minLevel: 40, tier: RaidTier.High },
+  { speciesId: POKEMON.Articuno, level: 75, minLevel: 50, tier: RaidTier.High },
+  { speciesId: POKEMON.Zapdos, level: 75, minLevel: 50, tier: RaidTier.High },
+  { speciesId: POKEMON.Moltres, level: 75, minLevel: 50, tier: RaidTier.High },
+  { speciesId: POKEMON.Mew, level: 80, minLevel: 55, tier: RaidTier.High },
+  { speciesId: POKEMON.Mewtwo, level: 80, minLevel: 55, tier: RaidTier.High },
 ]
 
 /**
@@ -38,9 +38,10 @@ export const RAID_BOSSES: RaidBoss[] = [
  * por tanto más vida) que los de RAID_BOSSES y mejores premios (`prizeMult` multiplica las cantidades de su tabla)
  */
 export const HARD_RAID_BOSSES: RaidBoss[] = [
-  { speciesId: POKEMON.Togekiss, level: 50, minLevel: 45, tier: RaidTier.MidHard, prizeMult: 2.5 },
-  { speciesId: POKEMON.Altaria, level: 60, minLevel: 45, tier: RaidTier.MidHard, prizeMult: 3 },
-  { speciesId: POKEMON.Salamence, level: 70, minLevel: 55, tier: RaidTier.MidHard, prizeMult: 3.5 }
+  { speciesId: POKEMON.Dragonite, level: 100, minLevel: 80, tier: RaidTier.High, prizeMult: 5 },
+  { speciesId: POKEMON.Salamence, level: 100, minLevel: 80, tier: RaidTier.High, prizeMult: 5 },
+  { speciesId: POKEMON.Ferropalmas, level: 100, minLevel: 80, tier: RaidTier.High, prizeMult: 5 },
+  { speciesId: POKEMON.Melenaleteo, level: 100, minLevel: 80, tier: RaidTier.High, prizeMult: 5 },
 ]
 
 /** Qué da una línea de premio: `Exp` es EXP para el Pokémon que luchó contra el jefe (además de la que gana por minuto) */
